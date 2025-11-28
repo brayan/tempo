@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description"
+        content="Track the current year with a GitHub-style contribution graph and countdown timer."/>
+  <title>Tempo</title>
+</head>
+<body>
+<div class="page" role="main">
+  <header>
+    <div class="countdown-cards">
+      <div class="countdown-row">
+        <div class="countdown-timer" id="countdownTimer" role="timer" aria-live="polite">
+          <div class="countdown-label" id="yearCountdownLabel">Year ----:</div>
+          <div class="countdown-values" id="countdownValues"></div>
+          <div class="progress-bar-container">
+            <div class="progress-bar-fill" id="progressBarFill"></div>
+          </div>
+          <div class="progress-stats">
+            <div class="progress-percentage" id="yearPercentage"></div>
+          </div>
+        </div>
+
+        <div class="countdown-timer" id="quarterCountdown" role="timer" aria-live="polite">
+          <div class="countdown-label" id="quarterCountdownLabel">Q-:</div>
+          <div class="countdown-values" id="countdownQuarterValues"></div>
+          <div class="progress-bar-container">
+            <div class="progress-bar-fill" id="progressBarQuarter"></div>
+          </div>
+          <div class="progress-stats">
+            <div class="progress-percentage" id="quarterProgressLabel"></div>
+          </div>
+        </div>
+
+        <div class="countdown-timer" id="weekCountdown" role="timer" aria-live="polite">
+          <div class="countdown-label" id="weekCountdownLabel">Week --:</div>
+          <div class="countdown-values" id="countdownWeekValues"></div>
+          <div class="progress-bar-container">
+            <div class="progress-bar-fill" id="progressBarWeek"></div>
+          </div>
+          <div class="progress-stats">
+            <div class="progress-percentage" id="weekProgressLabel"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="countdown-row single">
+        <div class="countdown-timer" id="dayCountdown" role="timer" aria-live="polite">
+          <div class="countdown-label" id="dayCountdownLabel">Day --:</div>
+          <div class="countdown-values" id="countdownDayValues"></div>
+          <div class="progress-bar-container">
+            <div class="progress-bar-fill" id="progressBarDay"></div>
+          </div>
+          <div class="progress-stats">
+            <div class="progress-percentage" id="dayProgressLabel"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="content" aria-label="Year visualization">
+    <div class="years" id="years" role="region" aria-label="Year calendar"></div>
+  </section>
+
+  <div class="info-panel" id="infoPanel" role="status" aria-live="polite">
+    <div class="info-panel-content">
+      <span id="infoPanelText"></span>
+      <button class="info-panel-close" id="infoPanelClose" aria-label="Close info panel">×</button>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>
